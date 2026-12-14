@@ -1,0 +1,18 @@
+sector,name,applications,selection_rate_pct,rnk
+Analytics,Company 10,222,34.7,1
+Analytics,Company 39,209,34.4,2
+Analytics,Company 27,207,34.3,3
+Consulting,Company 13,206,33.5,1
+Consulting,Company 04,202,32.7,2
+Consulting,Company 29,226,32.3,3
+Core Engineering,Company 19,204,32.4,1
+Core Engineering,Company 30,204,28.4,2
+FMCG,Company 01,237,31.6,1
+FMCG,Company 08,193,27.5,2
+FMCG,Company 31,235,27.2,3
+IT Services,Company 38,227,33.0,1
+IT Services,Company 40,211,32.7,2
+IT Services,Company 15,221,31.7,3
+Product,Company 02,227,29.5,1
+Product,Company 26,220,28.2,2
+Product,Company 32,233,27.9,3
