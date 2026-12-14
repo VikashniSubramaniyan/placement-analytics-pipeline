@@ -1,0 +1,17 @@
+{
+  "rows_extracted": {
+    "students": 1210,
+    "companies": 40,
+    "applications": 9040
+  },
+  "students_duplicates_removed": 10,
+  "students_invalid_cgpa_removed": 15,
+  "students_missing_marks_removed": 19,
+  "applications_duplicates_removed": 40,
+  "applications_orphans_removed": 309,
+  "rows_loaded": {
+    "students": 1166,
+    "companies": 40,
+    "applications": 8691
+  }
+}
