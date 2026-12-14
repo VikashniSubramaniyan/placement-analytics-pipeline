@@ -1,0 +1,36 @@
+branch,sector,applications,selection_rate_pct
+CIVIL,IT Services,113,23.9
+CIVIL,Analytics,163,23.9
+CIVIL,Consulting,129,23.3
+CIVIL,FMCG,113,22.1
+CIVIL,Product,110,21.8
+CSE,Analytics,548,36.1
+CSE,IT Services,325,35.1
+CSE,Product,415,34.7
+CSE,Consulting,516,31.6
+CSE,FMCG,336,27.7
+CSE,Core Engineering,99,20.2
+ECE,Core Engineering,94,38.3
+ECE,IT Services,310,32.6
+ECE,Analytics,490,29.4
+ECE,Consulting,468,27.1
+ECE,Product,361,21.6
+ECE,FMCG,295,16.6
+EEE,Core Engineering,66,42.4
+EEE,Consulting,287,28.9
+EEE,IT Services,192,26.0
+EEE,Analytics,331,24.5
+EEE,FMCG,214,24.3
+EEE,Product,240,22.9
+IT,Analytics,323,36.2
+IT,IT Services,202,35.6
+IT,Consulting,295,35.3
+IT,Product,256,34.8
+IT,FMCG,217,31.3
+IT,Core Engineering,65,18.5
+MECH,Core Engineering,57,35.1
+MECH,FMCG,158,32.3
+MECH,Consulting,232,25.9
+MECH,Analytics,301,24.3
+MECH,IT Services,160,22.5
+MECH,Product,183,21.9
